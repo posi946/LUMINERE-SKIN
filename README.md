@@ -12,6 +12,10 @@ python3 -m http.server 8000
 
 Then visit <http://localhost:8000>.
 
+## Theme
+
+The navigation includes a light/dark toggle. On a first visit it follows the system preference, and it remembers the visitor's choice in `localStorage`.
+
 ## Layout
 
 ```text
