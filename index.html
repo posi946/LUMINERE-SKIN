@@ -5,6 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <title>Lumière — Botanical Skincare</title>
+<meta name="description" content="Lumière is a botanical skincare concept: six clinical formulas, one quiet ritual. A single-page site with light and dark themes, built in plain HTML and CSS.">
+<meta name="theme-color" content="#FDF8F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100E" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumière">
+<meta property="og:title" content="Lumière — Botanical Skincare">
+<meta property="og:description" content="Six clinical formulas, one quiet ritual. A single-page botanical skincare concept with light and dark themes.">
+<meta property="og:url" content="https://posi946.github.io/LUMINERE-SKIN/">
+<meta property="og:image" content="https://posi946.github.io/LUMINERE-SKIN/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lumière, botanical skincare. Skin that truly glows.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lumière — Botanical Skincare">
+<meta name="twitter:description" content="Six clinical formulas, one quiet ritual. A single-page botanical skincare concept with light and dark themes.">
+<meta name="twitter:image" content="https://posi946.github.io/LUMINERE-SKIN/assets/og-cover.jpg">
 <script>
   (function () {
     try {
@@ -14,7 +31,7 @@
     } catch (e) {}
   })();
 </script>
-<link href="https://fonts.googleapis.com/css2?family=Ovo&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Ovo&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -639,6 +656,15 @@
   @media (max-width: 720px) {
     .nav-links { display: none; }
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
 </style>
 </head>
 <body>
@@ -677,10 +703,10 @@
   </div>
   <div class="hero-visual">
     <div class="hero-arch">
-      <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800&q=80" alt="Skincare hero">
+      <img src="assets/img/hero-botanical.jpg" alt="Sculptural cactus still life" width="760" height="1040" fetchpriority="high" decoding="async">
     </div>
     <div class="hero-arch-sm">
-      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&q=80" alt="Skincare detail">
+      <img src="assets/img/hero-detail.jpg" alt="Close detail of a Lumière bottle" width="320" height="440" decoding="async">
     </div>
     <div class="hero-badge">
       <div class="hero-badge-num">100%</div>
@@ -747,7 +773,7 @@
     <div class="product-card">
       <div class="product-img-wrap">
         <span class="product-tag">Bestseller</span>
-        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&q=80" alt="Radiance Serum">
+        <img src="assets/img/radiance-serum.jpg" alt="Radiance Serum in a frosted glass bottle" width="960" height="720" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <h3 class="product-name">Radiance Serum</h3>
@@ -761,7 +787,7 @@
 
     <div class="product-card">
       <div class="product-img-wrap">
-        <img src="https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=600&q=80" alt="Velvet Moisturiser">
+        <img src="assets/img/velvet-moisturiser.jpg" alt="Velvet Moisturiser in a cream jar" width="960" height="720" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <h3 class="product-name">Velvet Moisturiser</h3>
@@ -776,7 +802,7 @@
     <div class="product-card">
       <div class="product-img-wrap">
         <span class="product-tag">New</span>
-        <img src="https://images.unsplash.com/photo-1617897903246-719242758050?w=600&q=80" alt="Petal Cleansing Oil">
+        <img src="assets/img/petal-cleansing-oil.jpg" alt="Petal Cleansing Oil among foliage" width="960" height="720" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <h3 class="product-name">Petal Cleansing Oil</h3>
@@ -790,7 +816,7 @@
 
     <div class="product-card">
       <div class="product-img-wrap">
-        <img src="https://images.unsplash.com/photo-1556228841-a3c527ebefe5?w=600&q=80" alt="Rose Essence Toner">
+        <img src="assets/img/rose-essence-toner.jpg" alt="Rose Essence Toner in clear glass" width="960" height="720" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <h3 class="product-name">Rose Essence Toner</h3>
@@ -805,7 +831,7 @@
     <div class="product-card">
       <div class="product-img-wrap">
         <span class="product-tag">Limited</span>
-        <img src="https://images.unsplash.com/photo-1601049541271-51eea292c3a6?w=600&q=80" alt="Overnight Renewal Mask">
+        <img src="assets/img/overnight-mask.jpg" alt="Overnight Renewal Mask brush still life" width="960" height="720" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <h3 class="product-name">Overnight Renewal Mask</h3>
@@ -819,7 +845,7 @@
 
     <div class="product-card">
       <div class="product-img-wrap">
-        <img src="https://images.unsplash.com/photo-1599305090598-fe179d501227?w=600&q=80" alt="Dew Drop Eye Cream">
+        <img src="assets/img/dew-drop-eye-cream.jpg" alt="Dew Drop Eye Cream jar" width="960" height="720" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <h3 class="product-name">Dew Drop Eye Cream</h3>
@@ -858,10 +884,10 @@
   </div>
   <div class="feature-arches">
     <div class="feature-arch">
-      <img src="https://images.unsplash.com/photo-1591019479261-1a103585c559?w=500&q=80" alt="Botanicals">
+      <img src="assets/img/botanicals.jpg" alt="Sculptural botanicals" width="1480" height="560" loading="lazy" decoding="async">
     </div>
     <div class="feature-arch">
-      <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500&q=80" alt="Lab">
+      <img src="assets/img/lab.jpg" alt="Glassware in daylight" width="1480" height="560" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -940,7 +966,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2025 Lumière Skin. All rights reserved.</span>
+    <span>© 2026 Lumière Skin. All rights reserved.</span>
     <div style="display:flex;gap:24px">
       <a href="#">Privacy</a>
       <a href="#">Terms</a>
