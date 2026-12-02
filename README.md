@@ -45,7 +45,7 @@ python3 -m http.server 8000
 
 Then visit [localhost:8000](http://localhost:8000).
 
-If your network blocks `github.io`, [this mirror](https://raw.githack.com/posi946/LUMINERE-SKIN/main/index.html) serves the same file.
+If your network blocks `github.io`, [this archived snapshot](https://web.archive.org/web/20261202010255/https://posi946.github.io/LUMINERE-SKIN/) shows the same build.
 
 ## Structure
 
